@@ -1,3 +1,4 @@
+```html
 <!DOCTYPE html>
 <html lang="en-US">
 <head>
@@ -21,8 +22,8 @@
 
     <main class="contact-main">
         <section class="contact-intro">
-            <h1>Contact Us</h1>
-            <h2>Exciting Expeditions</h2>
+            <h1>Contact Exciting Expeditions</h1>
+            <h2>Get in Touch</h2>
             <address>
                 123 Main River Street<br>
                 Kolob, California<br>
@@ -55,9 +56,21 @@
 
                 <fieldset class="purpose-fieldset">
                     <legend>Message Purpose</legend>
-                    <label><input type="radio" name="purpose" value="general-inquiry" required> General Inquiry</label>
-                    <label><input type="radio" name="purpose" value="reservation-question"> Reservation Question</label>
-                    <label><input type="radio" name="purpose" value="website-suggestion"> Website Suggestion</label>
+
+                    <label for="general">
+                        <input type="radio" id="general" name="purpose" value="general-inquiry" required>
+                        General Inquiry
+                    </label>
+
+                    <label for="reservation">
+                        <input type="radio" id="reservation" name="purpose" value="reservation-question">
+                        Reservation Question
+                    </label>
+
+                    <label for="suggestion">
+                        <input type="radio" id="suggestion" name="purpose" value="website-suggestion">
+                        Website Suggestion
+                    </label>
                 </fieldset>
 
                 <div class="form-field message-field">
@@ -79,15 +92,26 @@
             <div class="team-gallery">
                 <figure>
                     <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Portrait of Olivia Bennett">
-                    <figcaption><strong>Olivia Bennett</strong><span>Reservations Manager</span></figcaption>
+                    <figcaption>
+                        <strong>Olivia Bennett</strong>
+                        <span>Reservations Manager</span>
+                    </figcaption>
                 </figure>
+
                 <figure>
                     <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Portrait of Daniel Carter">
-                    <figcaption><strong>Daniel Carter</strong><span>Head Rafting Guide</span></figcaption>
+                    <figcaption>
+                        <strong>Daniel Carter</strong>
+                        <span>Head Rafting Guide</span>
+                    </figcaption>
                 </figure>
+
                 <figure>
                     <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Portrait of Sophia Brooks">
-                    <figcaption><strong>Sophia Brooks</strong><span>Customer Support Officer</span></figcaption>
+                    <figcaption>
+                        <strong>Sophia Brooks</strong>
+                        <span>Customer Support Officer</span>
+                    </figcaption>
                 </figure>
             </div>
         </section>
@@ -103,3 +127,4 @@
     </footer>
 </body>
 </html>
+```
